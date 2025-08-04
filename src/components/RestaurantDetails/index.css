@@ -1,0 +1,323 @@
+.food-img {
+  width: 160px;
+  height: 100px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+.res-back {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  list-style-type: none;
+  margin: 10px;
+  gap: 20px;
+}
+.restaurant-banner {
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+}
+.food-items-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+
+  flex-wrap: wrap;
+  margin-left: 100px;
+}
+.res-two {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  list-style-type: none;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 40vw;
+  margin-top: 20px;
+  margin-left: 80px;
+}
+.res-btn {
+  background-color: transparent;
+  color: #f7931e;
+  border: 2px solid #f7931e;
+  width: 50px;
+  height: 20px;
+  border-radius: 2px;
+}
+.res-back {
+  background-color: #342c2c;
+  color: #ffffff;
+  height: 250px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+.quantity-controls {
+  display: flex;
+  gap: 5px;
+}
+.vertical {
+  width: 1px;
+  height: 40px;
+  background-color: #444;
+}
+.res-rate {
+  display: flex;
+
+  gap: 20px;
+}
+.res-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.yellow-star {
+  color: gold;
+  font-size: 15px;
+}
+
+@media screen and (min-width: 768px) {
+  .food-img {
+    width: 160px;
+    height: 100px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+  }
+  .res-back {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    list-style-type: none;
+    margin: 10px;
+    gap: 20px;
+  }
+  .restaurant-banner {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+  }
+  .food-items-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+
+    flex-wrap: wrap;
+    margin-left: 100px;
+  }
+  .res-two {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    list-style-type: none;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 40vw;
+    margin-top: 20px;
+    margin-left: 80px;
+  }
+  .res-btn {
+    background-color: transparent;
+    color: #f7931e;
+    border: 2px solid #f7931e;
+    width: 50px;
+    height: 20px;
+    border-radius: 2px;
+  }
+  .res-back {
+    background-color: #342c2c;
+    color: #ffffff;
+    height: 250px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+  .quantity-controls {
+    display: flex;
+    gap: 5px;
+  }
+  .vertical {
+    width: 1px;
+    height: 40px;
+    background-color: #444;
+  }
+  .res-rate {
+    display: flex;
+
+    gap: 20px;
+  }
+  .res-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .yellow-star {
+    color: gold;
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .res-back {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    height: auto;
+    flex-wrap: nowrap;
+    gap: 20px;
+    font-family: 'DM-Sans';
+    font-size: 10px;
+  }
+
+  .restaurant-banner {
+    width: 100px;
+    height: auto;
+  }
+
+  .res-details {
+    width: 50%;
+    gap: 10px;
+  }
+
+  .res-rate {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .vertical {
+    width: 1px;
+    height: 40px;
+    background-color: #444;
+  }
+
+  .food-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 10px;
+    padding: 0 10px;
+    font-family: 'DM-Sans';
+    font-size: 15px;
+  }
+
+  .res-two {
+    flex-direction: row;
+    align-items: center;
+    margin-left: 0;
+    width: 100%;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .food-img {
+    width: 130px;
+    height: 80px;
+    margin-bottom: 0;
+  }
+
+  .res-details {
+    flex: 1;
+    gap: 5px;
+  }
+
+  .res-btn {
+    width: 50px;
+    height: 25px;
+  }
+
+  .quantity-controls {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .food-img {
+    width: 160px;
+    height: 100px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+  }
+  .res-back {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    list-style-type: none;
+    margin: 10px;
+    gap: 20px;
+  }
+  .restaurant-banner {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+  }
+  .food-items-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+
+    flex-wrap: wrap;
+    margin-left: 100px;
+  }
+  .res-two {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    list-style-type: none;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 40vw;
+    margin-top: 20px;
+    margin-left: 80px;
+  }
+  .res-btn {
+    background-color: transparent;
+    color: #f7931e;
+    border: 2px solid #f7931e;
+    width: 50px;
+    height: 20px;
+    border-radius: 2px;
+  }
+  .res-back {
+    background-color: #342c2c;
+    color: #ffffff;
+    height: 250px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+  .quantity-controls {
+    display: flex;
+    gap: 5px;
+  }
+  .vertical {
+    width: 1px;
+    height: 40px;
+    background-color: #444;
+  }
+  .res-rate {
+    display: flex;
+
+    gap: 20px;
+  }
+  .res-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .yellow-star {
+    color: gold;
+    font-size: 15px;
+  }
+}
